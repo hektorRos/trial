@@ -1,14 +1,9 @@
-function fakultet(number){
-    let result = 1
+let knapp = document.querySelector("button")
+let inmäntesfält = document.querySelector("input")
+let lista = document.querySelector("ul")
 
-    for(let i = number; i>= 1; i--){
-        result = result * i
-       
-    }
-    return result
-}
-
-
-console.log(fakultet(5))
-console.log(fakultet(100))
-
+knapp.addEventListener("click", function(){
+    let li = document.createElement("li")
+    li.innerHTML=inmäntesfält.value
+    lista.appendChild(li)
+})
