@@ -1,9 +1,10 @@
-let knapp = document.querySelector("button")
-let inmäntesfält = document.querySelector("input")
-let lista = document.querySelector("ul")
+let verity = 0;
+ const cookie = document.getElementById("verity");
+ const verityTEXT = document.getElementById("verityText");
 
-knapp.addEventListener("click", function(){
-    let li = document.createElement("li")
-    li.innerHTML=inmäntesfält.value
-    lista.appendChild(li)
-})
+ cookie.addEventListener("click", function(){
+    verity = verity + 1;
+    verityTEXT.innerHTML = "Veritys: " + verity;
+ });
+
+ 

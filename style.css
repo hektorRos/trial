@@ -1,3 +1,13 @@
 body{
-    background-color: aliceblue;
+    background-color: black;
+}
+
+img{
+    display: block;
+    margin: auto;
+}
+
+h1{
+    color: white;
+    text-align: center;
 }
