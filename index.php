@@ -1,7 +1,6 @@
 <?php
 
-$name = "holger";
-echo $name;
+$index = $_GET['index'];
 
 ?>
 
@@ -13,9 +12,5 @@ echo $name;
     <title>Document</title>
 </head>
 <body>
-    <p>
-        <?php echo "hej $name";?>
-    </p>
-    
 </body>
 </html>
