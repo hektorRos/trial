@@ -1,6 +1,6 @@
 <?php
 
-$index = $_GET["index"];
+
 
 ?>
 
@@ -12,8 +12,12 @@ $index = $_GET["index"];
     <title>Document</title>
 </head>
 <body>
-<p>
-    <?php echo "du har index";?>
-</p>
+<form method="POST">
+    <input type="text">
+    <input type="password">
+    <button type="submit">Logga in</button>
+</form>
+
+
 </body>
 </html>
