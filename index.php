@@ -12,5 +12,8 @@ $index = $_GET['index'];
     <title>Document</title>
 </head>
 <body>
+<p>
+    <?php echo "du har index";?>
+</p>
 </body>
 </html>
