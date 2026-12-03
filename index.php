@@ -1,6 +1,6 @@
 <?php
 
-$index = $_GET['index'];
+$index = $_GET["index"];
 
 ?>
 
