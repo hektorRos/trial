@@ -1,10 +1,6 @@
 <?php
-$username = $_POST["username"];
-$password = $_POST["password"];
-
-echo $username;
-echo $password;
-
+$namn = $_GET["name"];
+$ålder = $_GET["age"];
 ?>
 
 <!DOCTYPE html>
@@ -15,12 +11,7 @@ echo $password;
     <title>Document</title>
 </head>
 <body>
-<form method="POST">
-    <input type="text" name="username">
-    <input type="password" name="password">
-    <button type="submit">Logga in</button>
-</form>
-
-
+    <h1>Hello, <?php echo $namn; ?>!</h1>
+    <p>You are <?php echo $ålder; ?> years old.</p>
 </body>
 </html>
