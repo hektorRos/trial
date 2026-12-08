@@ -1,6 +1,18 @@
 <?php
 $user = $_GET["user"];
 echo $user;
+
+if($user == "user1") {
+    echo "<h1> Du är användare 1</h1>";
+}
+
+else if($user == "user2"){
+    echo "<h1> Du är änvandare 2</h1>";
+}
+
+else{
+    echo "<h1> Okänd användare</h1>";
+}
 ?>
 
 <!DOCTYPE html>
