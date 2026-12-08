@@ -2,11 +2,11 @@
 $user = $_GET["user"];
 echo $user;
 
-if($user == "user1") {
+if($user == "1") {
     echo "<h1> Du är användare 1</h1>";
 }
 
-else if($user == "user2"){
+else if($user == "2"){
     echo "<h1> Du är änvandare 2</h1>";
 }
 
