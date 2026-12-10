@@ -8,7 +8,7 @@ if($inmatat_lösenord == $rätt_lösenord) {
 } else {
     echo "Fel lösenord.";
 } else {
-    echo "Vänligen skriv ditt lösenord-";
+    echo "Vänligen skriv ditt lösenord";
 }
 
 ?>
