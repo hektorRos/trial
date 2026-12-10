@@ -1,18 +1,14 @@
 <?php
-$user = $_GET["user"];
-echo $user;
 
-if($user == "1") {
-    echo "<h1> HEj lars 1</h1>";
+$inmatat_lösenord = $_GET["password"];
+$rätt_lösenord = "ABC123_";
+
+if($inmatat_lösenord == $rätt_lösenord) {
+    echo "Du har loggat in";
+} else {
+    echo "Fel lösenord.";
 }
 
-else if($user == "2"){
-    echo "<h1> hej lars 2</h1>";
-}
-
-else{
-    echo "<h1> Okänd</h1>";
-}
 ?>
 
 <!DOCTYPE html>
