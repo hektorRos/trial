@@ -1,17 +1,24 @@
 <?php
 
-$inmatat_lösenord = $_GET["password"];
-$rätt_lösenord = "ABC123_";
+$username = "store_user";
+$password = "Store123!";
+$host = "localhost";
+$dbname = "store";
 
-if($inmatat_lösenord == $rätt_lösenord) {
-    echo "Du har loggat in";
-} else {
-    echo "Fel lösenord.";
-} else {
-    echo "Vänligen skriv ditt lösenord";
+$conn = new mysqli($host, $username, $password, $dbname);
+
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
 }
+echo "Connected successfully";
 
 ?>
+
+
+
+
+
+
 
 <!DOCTYPE html>
 <html lang="en">
@@ -21,6 +28,5 @@ if($inmatat_lösenord == $rätt_lösenord) {
     <title>Document</title>
 </head>
 <body>
-
 </body>
 </html>
